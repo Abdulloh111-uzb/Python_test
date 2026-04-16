@@ -1,0 +1,30 @@
+# Test savollar
+savollar = [
+    {
+        "savol": "Python qaysi turdagi til?",
+        "variantlar": ["A) Past darajali", "B) Yuqori darajali", "C) Assembly"],
+        "Tjavob": "B"
+    },
+    {
+        "savol": "2 + 2 = ?",
+        "variantlar": ["A) 3", "B) 4", "C) 5"],
+        "Tjavob": "B"
+    }
+]
+
+score = 0
+
+for q in savol:
+    print("\n" + q["savol"])
+    for opt in q["variantlar"]:
+        print(opt)
+    
+    user_answer = input("Javobni kiriting (A/B/C): ").upper()
+    
+    if user_answer == q["Tjavob"]:
+        print("To‘g‘ri!")
+        score += 1
+    else:
+        print("Noto‘g‘ri!")
+
+print(f"\nSizning natijangiz: {score}/{len(questions)}")
